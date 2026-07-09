@@ -1,0 +1,45 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is entered into as of February 10, 2026, between
+Brightline Software Pvt Ltd, having its principal office in Lahore, Pakistan ("Company"),
+and Bilal Ahmed ("Employee").
+
+1. POSITION AND DUTIES
+Employee shall serve as Senior Backend Engineer, reporting to the Head of Engineering.
+Employee shall perform such duties as are customarily associated with this position.
+
+2. COMPENSATION
+Company shall pay Employee a gross monthly salary of PKR 350,000, payable on the last
+working day of each month via bank transfer. Employee shall also be eligible for an
+annual performance bonus at the sole discretion of the Company.
+
+3. PROBATION PERIOD
+Employee shall serve a probation period of three (3) months from the Effective Date,
+during which either party may terminate this Agreement with seven (7) days written notice.
+
+4. CONFIDENTIALITY
+Employee agrees to keep confidential all proprietary information, source code, and business
+data of the Company both during and after employment, for a period of two (2) years following
+termination.
+
+5. TERMINATION
+After the probation period, either party may terminate this Agreement with thirty (30) days
+written notice. The Company may terminate immediately for cause, including but not limited to
+gross misconduct or breach of confidentiality obligations.
+
+6. NON-COMPETE
+For a period of six (6) months after termination, Employee shall not join or found a company
+that directly competes with the Company's core business within Pakistan.
+
+7. LEAVE ENTITLEMENT
+Employee shall be entitled to 20 days of paid annual leave and 10 days of sick leave per year.
+
+8. GOVERNING LAW
+This Agreement is governed by the laws of the Islamic Republic of Pakistan.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+Brightline Software Pvt Ltd                        Employee
+By: ______________________                          By: ______________________
+Name: Ayesha Malik                                    Name: Bilal Ahmed
+Title: Head of HR                                     Date: ______________________

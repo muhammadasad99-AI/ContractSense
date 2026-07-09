@@ -1,0 +1,40 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of January 15, 2026
+("Effective Date") by and between TechNova Solutions Pvt Ltd, a company incorporated in
+Pakistan, having its registered office in Islamabad ("Party A"), and Horizon Ventures LLC,
+a company incorporated in Delaware, USA ("Party B").
+
+1. PURPOSE
+The parties wish to explore a potential business relationship in connection with software
+development services (the "Purpose"). In connection with the Purpose, each party may disclose
+to the other certain confidential technical and business information.
+
+2. CONFIDENTIAL INFORMATION
+"Confidential Information" means any information disclosed by either party to the other,
+either directly or indirectly, in writing, orally, or by inspection of tangible objects,
+which is designated as "Confidential" or which reasonably should be understood to be
+confidential given the nature of the information.
+
+3. OBLIGATIONS
+Each party agrees to use the Confidential Information solely for the Purpose and to protect
+the Confidential Information using the same degree of care it uses for its own confidential
+information, but in no event less than reasonable care.
+
+4. TERM
+This Agreement shall remain in effect for a period of two (2) years from the Effective Date,
+unless terminated earlier by either party with thirty (30) days written notice.
+
+5. PAYMENT
+No payment obligations arise under this Agreement.
+
+6. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware, without regard to its
+conflict of law principles.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+TechNova Solutions Pvt Ltd                         Horizon Ventures LLC
+By: ______________________                         By: ______________________
+Name: Ahmed Raza                                    Name: John Miller
+Title: CEO                                          Title: Managing Partner

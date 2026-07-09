@@ -1,0 +1,25 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is made effective March 1, 2026 between Client
+Retail Group Inc. ("Client") and Freelance Dev Studio ("Contractor").
+
+1. SERVICES
+Contractor shall provide website development and maintenance services as requested by
+Client from time to time.
+
+2. PAYMENT
+Client agrees to pay Contractor a fee to be determined based on the scope of work.
+Payment shall be made as agreed upon verbally between the parties.
+
+3. DURATION
+This Agreement shall continue until either party decides to end the working relationship.
+
+4. INTELLECTUAL PROPERTY
+All work product created by Contractor may be used by either party.
+
+5. LIABILITY
+Contractor shall not be liable for any damages of any kind under any circumstances.
+
+6. SIGNATURES
+Client: ______________________
+Contractor: ______________________
